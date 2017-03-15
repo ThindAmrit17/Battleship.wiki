@@ -1,0 +1,1 @@
+Write about user interface of the battleship game
