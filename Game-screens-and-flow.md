@@ -1,4 +1,4 @@
-Show the basic screens of the game and how a player can get between each. For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.
+
 # Battleship main- screen
 <img src="https://images-na.ssl-images-amazon.com/images/I/51aJhqcmngL._SY300_.jpg" alt="Battleship Logo">
 <hr />
