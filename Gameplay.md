@@ -14,8 +14,8 @@ Classes of ships available:
 | 4  | Submarine  | 3 |
 | 5  | Destroyer  | 2 |
 
-At the start of the game, players set up their navy by placing ships on their primary grid. Ship can be placed anywhere on the grid so long as they:
-* don't overlap
+At the start of the game, players set up their navy by placing ships on their primary grid. Ships can be placed anywhere on the grid so long as they:
+* don't overlap with each other
 * don't extend past the border of the grid
 
 Players take turns firing shots at a coordinate on the opposing player's primary grid. If the target shares a coordinate with an enemy ship, it counts as a hit. Otherwise, it misses and falls right into the water. Each shot made by a player is recorded on their tracking screen. A red square indicates a hit, and a white square indicates a miss. Ships are operational until all squares comprising them have been hit.
