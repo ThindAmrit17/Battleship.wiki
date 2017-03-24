@@ -4,3 +4,4 @@ Welcome to the Battleship wiki!<br />
 ### Amritpal Singh thind
 ### Jason Liew
 ### Animesh Sharma
+### Ben Bullock
