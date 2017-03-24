@@ -4,6 +4,6 @@ In this project we will design and develop Battleship, an digitised adaptation o
 
 The project team members are:
 * Jason Liew
-* Thind Amrit
+* Amritpal Singh Thind
 * Animesh Sharma
 * Ben Bullock
