@@ -6,3 +6,4 @@ The project team members are:
 * Jason Liew
 * Thind Amrit
 * Animesh Sharma
+* Ben Bullock
