@@ -5,12 +5,3 @@ Mouse position not interpreted properly when interacting with gameboard during i
 
 ## Issue #2
 Vertical placement button during initial setup phase cannot be pressed. This at the moment can be circumvented by using the up-arrow key instead. 
-
-## Issue #3
-Sound file siren.wav cannot be found during initial game load.
-
-## Issue #4
-Even though a highscores.txt file exists under /Resources, player highscores are not actually saved to it.
-
-## Issue #5
-Shots are still counted after clicking a target that has already been hit.
