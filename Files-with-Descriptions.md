@@ -32,34 +32,34 @@ All the files provided with their description
 
 [UtilityFunctions.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/UtilityFunctions.vb): This module file includes a number of utility methods for drawing and interacting with the mouse. 
 
-[AIHardPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIHardPlayer.vb)
+[AIHardPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIHardPlayer.vb): This file is a hard AI setting. This player know the direction of ships once it has hit it twice. If the ship has not been destroyed it will shoot the other way. If the ship still hasn't been destroyed then it will know it has hit multiple ships.
 
-[AIMediumPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIMediumPlayer.vb)
+[AIMediumPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIMediumPlayer.vb): This file is a medium AI setting. It will try to destroy a ship if it has hit a ship.
 
-[AIOption.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIOption.vb)
+[AIOption.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIOption.vb): This file is a Enumeration of all the AI settings. Hard, medium and easy.
 
-[AIPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIPlayer.vb)
+[AIPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIPlayer.vb): This file is a type of player. It has the ability to randomly deploy ships and has the functionality to generate coordinates and shoot at tiles.
 
-[AttackResult.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AttackResult.vb)
+[AttackResult.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AttackResult.vb): This class file handles the result of an attack after a shot has been made. 
 
-[BattleShipsGame.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/BattleShipsGame.vb)
+[BattleShipsGame.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/BattleShipsGame.vb): This class file controls most of the game. It Add both players to the game and checks to make sure both players are added before starting the game. Allows the player to shoot and changes the turn to the other player. Checks if the players have been destroyed. 
 
-[Direction.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Direction.vb)
+[Direction.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Direction.vb): This file is the enumeration of the ships direction. UpDown, LeftRight.
 
-[ISeaGrid.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ISeaGrid.vb)
+[ISeaGrid.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ISeaGrid.vb): This interface file is the read only interface of the grid. It allows the player to see and attack their opponents grid.
 
-[Player.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Player.vb)
+[Player.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Player.vb): This class files handles the interface of the player. It can also check if all the ships have been destroyed. 
 
-[ResultOfAttack.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ResultOfAttack.vb)
+[ResultOfAttack.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ResultOfAttack.vb): This file is the enumeration of all the possible results of an attack. Hit, Miss, Destroyed, ShotAlready, GameOver.
 
-[SeaGrid.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/SeaGrid.vb)
+[SeaGrid.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/SeaGrid.vb): This class file is the grid itself. This can also be used with SeaGridAdapter to mask the position of the ships.
 
-[SeaGridAdapter.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/SeaGridAdapter.vb)
+[SeaGridAdapter.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/SeaGridAdapter.vb): This clas file allows a ship tile to be changed to a sea tile.
 
-[Ship.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Ship.vb)
+[Ship.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Ship.vb): This class file is the ship itself. Within this class it has the shipname, size, number of hits and location. It is able to add tiles, remove hits taken and if its destroyed or deployed.
 
-[ShipName.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ShipName.vb)
+[ShipName.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/ShipName.vb): This file has the enumeration of all the shipnames. none = 1, tug = 2, submarine = 3, destroyer = 4, battleship = 4, Aircraft carrier = 5. 
 
-[Tile.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Tile.vb)
+[Tile.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/Tile.vb): This class file is the location on the grid. It will know if it has a ship on it or if it has been shot.
 
-[TileView.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/TileView.vb)
+[TileView.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/TileView.vb): This file is the enumeration of the TileView. Sea, Miss, Ship, Hit.
