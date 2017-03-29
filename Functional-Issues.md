@@ -13,4 +13,4 @@ Although a highscore.txt file exists under resources/player high score but high-
 Ships disappear when using the moving arrows, it seems  that the movement are not allowed, or they provide the wrong values, and it simply takes the ship off the board, requiring the user to place it back again.
 
 ## Issue #5
-when pressing the ‘play’ option, whatever ship is currently being selected will disappear from the screen, removing the ‘play’ button and leaving the error message “Ship can’t fit on the board.”
+When pressing the ‘play’ option, whatever ship is currently being selected will disappear from the screen, removing the ‘play’ button and leaving the error message “Ship can’t fit on the board.”
