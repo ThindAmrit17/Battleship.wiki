@@ -1,16 +1,16 @@
 All the files provided with their description
 
-[README.md](https://github.com/ThindAmrit17/Battleship/blob/master/VB/README.md)
+[README.md](https://github.com/ThindAmrit17/Battleship/blob/master/VB/README.md): A readme file that outlines the requirements of the code and basic instructions on how to run the program.
 
-[Build.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/build.sh)
+[Build.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/build.sh): A shell file that debugs and compiles all the code together.
 
-[Clean.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/clean.sh)
+[Clean.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/clean.sh): Is a shell file that 
 
-[contributors.txt](https://github.com/ThindAmrit17/Battleship/blob/master/VB/contributors.txt)
+[contributors.txt](https://github.com/ThindAmrit17/Battleship/blob/master/VB/contributors.txt): Is a text file that shows who contributed to the source code of the battleship project.
 
-[out.log](https://github.com/ThindAmrit17/Battleship/blob/master/VB/out.log)
+[out.log](https://github.com/ThindAmrit17/Battleship/blob/master/VB/out.log): is a log of all the messages and alerts from compiling the code.
 
-[run.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/run.sh)
+[run.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/run.sh): Is a shell file that runs the battleship program.
 
 [DeploymentController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DeploymentController.vb)
 
