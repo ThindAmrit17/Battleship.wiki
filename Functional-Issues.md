@@ -5,3 +5,9 @@ Mouse position not interpreted properly when interacting with gameboard during i
 
 ## Issue #2
 Vertical placement button during initial setup phase cannot be pressed. This at the moment can be circumvented by using the up-arrow key instead. 
+
+## Issue #3
+Although a highscore.txt file exists under resources/player high score but high-scores are not saved in this file.
+
+## Issue #4
+Ships disappear when using the moving arrows, it seems  that the movement are not allowed, or they provide the wrong values, and it simply takes the ship off the board, requiring the user to place it back again.
