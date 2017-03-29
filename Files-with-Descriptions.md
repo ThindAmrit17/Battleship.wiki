@@ -12,25 +12,25 @@ All the files provided with their description
 
 [run.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/run.sh): Is a shell file that runs the battleship program.
 
-[DeploymentController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DeploymentController.vb)
+[DeploymentController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DeploymentController.vb): This file handles the user input during the deployment phase. This includes, ships, deploying ships, changing the direction of the ships, randomising deployment and ending deployment.
 
-[DiscoveryController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DiscoveryController.vb)
+[DiscoveryController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DiscoveryController.vb): This file deals with the battle phase. Handles the discovery input of the game and draws the game during the attack phase.
 
-[EndingGameController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/EndingGameController.vb)
+[EndingGameController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/EndingGameController.vb): This file is responsible for handling the interactions at the end of the game. Shows the win/lose status, reading in the highsSwinGame.
 
-[GameController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameController.vb)
+[GameController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameController.vb): This file controls the game, manages the user input and displays the current state of the game. Changes AI settings based on user defined value.
 
-[GameLogic.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameLogic.vb)
+[GameLogic.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameLogic.vb): This module file handles the graphics window, loads the resources and frees the resources and handles the game loop.
 
-[GameResources.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameResources.vb)
+[GameResources.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameResources.vb): This module file handles all the resources.
 
-[GameState.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameState.vb)
+[GameState.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/GameState.vb): This file is responsible for representing the state of the game. E.G. whether it's in the main menu, the game menu, the high scores menu etc.
 
-[HighScoreController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/HighScoreController.vb)
+[HighScoreController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/HighScoreController.vb): This module file handles the saving, reading, drawing, format of the high score data.
 
-[MenuController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/MenuController.vb)
+[MenuController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/MenuController.vb): This module file handles all the menu inputs from the main menu, game menu and the settings menu. 
 
-[UtilityFunctions.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/UtilityFunctions.vb)
+[UtilityFunctions.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/UtilityFunctions.vb): This module file includes a number of utility methods for drawing and interacting with the mouse. 
 
 [AIHardPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIHardPlayer.vb)
 
