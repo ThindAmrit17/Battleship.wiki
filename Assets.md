@@ -13,5 +13,5 @@
 <p> There are total five type of ships which a player can use to display on its screen at different places </p>
 
 <h2> Sounds </h2>
-The team will use different sounds to function with different task such as ship got hit or ship is destroyed or at the start of the game. These can be found under resources/sounds folder   
+The team will use different sounds to function with different task such as ship got hit or ship is destroyed or at the start of the game. These can be found under resources/sounds folder. For example, a ship horn sound can be used during the beginning of the game as a indication of start of the game. When a player fires a shot, a Fire! Command can be heard. If a target is hit then an explosion can be heard, if there's no hit then a splash is heard instead.   
  
