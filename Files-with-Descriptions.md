@@ -1,6 +1,6 @@
 All the files provided with their description
 
-#Battleship Folder
+# Battleship Folder
 
 [README.md](https://github.com/ThindAmrit17/Battleship/blob/master/VB/README.md): A readme file that outlines the requirements of the code and basic instructions on how to run the program.
 
@@ -14,7 +14,7 @@ All the files provided with their description
 
 [run.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/run.sh): Is a shell file that runs the battleship program.
 
-##src
+## src
 
 [DeploymentController.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/DeploymentController.vb): This file handles the user input during the deployment phase. This includes, ships, deploying ships, changing the direction of the ships, randomising deployment and ending deployment.
 
@@ -36,7 +36,7 @@ All the files provided with their description
 
 [UtilityFunctions.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/UtilityFunctions.vb): This module file includes a number of utility methods for drawing and interacting with the mouse. 
 
-###Model
+### Model
 
 [AIHardPlayer.vb](https://github.com/ThindAmrit17/Battleship/blob/master/VB/src/Model/AIHardPlayer.vb): This file is a hard AI setting. This player know the direction of ships once it has hit it twice. If the ship has not been destroyed it will shoot the other way. If the ship still hasn't been destroyed then it will know it has hit multiple ships.
 
