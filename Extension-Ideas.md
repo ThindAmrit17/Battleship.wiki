@@ -6,3 +6,6 @@ Add more options to the settings tab in the main menu (other than difficulty). F
 
 ## Animations
 Add some animations for gameplay events such as shots, hits, misses and sinks.
+
+## Online Multiplayer
+Add the ability for people to player online over the internet or local wireless.
