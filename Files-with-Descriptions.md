@@ -1,6 +1,6 @@
 All the files provided with their description
 
-# Battleship Folder
+# Battleship
 
 [README.md](https://github.com/ThindAmrit17/Battleship/blob/master/VB/README.md): A readme file that outlines the requirements of the code and basic instructions on how to run the program.
 
@@ -13,6 +13,24 @@ All the files provided with their description
 [out.log](https://github.com/ThindAmrit17/Battleship/blob/master/VB/out.log): is a log of all the messages and alerts from compiling the code.
 
 [run.sh](https://github.com/ThindAmrit17/Battleship/blob/master/VB/run.sh): Is a shell file that runs the battleship program.
+
+## Resources
+
+[HighScores.txt](https://github.com/ThindAmrit17/Battleship/blob/master/C%23/Resources/highscores.txt): Is where the high scores are saved to.
+
+[Swingame.ico](https://github.com/ThindAmrit17/Battleship/blob/master/C%23/Resources/SwinGame.ico): Swingame Icon
+
+[Swingame.icns](https://github.com/ThindAmrit17/Battleship/blob/master/C%23/Resources/SwinGame.icns): Swingame file
+
+[Animations](https://github.com/ThindAmrit17/Battleship/tree/master/C%23/Resources/animations): A folder containing the animations for the startup and splash screen.
+
+[Fonts](https://github.com/ThindAmrit17/Battleship/tree/master/C%23/Resources/fonts): A folder containing all the font files. Arial, Cour, ffaccess, maven_pro_regular.
+
+[Images](https://github.com/ThindAmrit17/Battleship/tree/master/C%23/Resources/images): A folder containing all the images that are used in the game.
+
+[Panels](https://github.com/ThindAmrit17/Battleship/tree/master/C%23/Resources/panels): A folder that contains the file that controls how the GUI is set up.
+
+[Sounds](https://github.com/ThindAmrit17/Battleship/tree/master/C%23/Resources/sounds): A folder that contains all the sound files that are used in the battleship game.
 
 ## src
 
