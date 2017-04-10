@@ -9,3 +9,10 @@ Add some animations for gameplay events such as shots, hits, misses and sinks.
 
 ## Online Multiplayer
 Add the ability for people to play online over the internet or local wireless.
+
+## Adding exit button
+Add the exit button on screen while playing games so that player can return to main-menu after finising the game
+
+##  Different difficulty levels
+Adding different difficulties levels to the game such as easy, medium or hard.
+ 
