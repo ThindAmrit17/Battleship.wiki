@@ -15,4 +15,7 @@ Add the exit button on screen while playing games so that player can return to m
 
 ##  Different difficulty levels
 Adding different difficulties levels to the game such as easy, medium or hard.
+
+## Credits screen
+Add an extra option in the main menu screen to view game credits, showing info of the game developers.
  
