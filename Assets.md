@@ -6,7 +6,7 @@
 
 <h2> When player make a move </h2>
 <img src="http://www.pogo.com/hotdeploy/us/promotions/img/game-landing/battleship/overview-q1.jpg" alt= "play" >
- <p>when player make a move, if he hits an opponent player ship than the box will appear as red otherwise it will appear as blue as shown in the picture.</p>
+ <p>when player makes a move, if he hits an opponent player ship than the box will appear as red otherwise it will appear as blue as shown in the picture.</p>
  
 <h2> Types of Ships </h2>
 <img src="https://s-media-cache-ak0.pinimg.com/originals/61/80/8f/61808ff1b802ef02959caa1694b752ff.gif" alt= "ships" >
