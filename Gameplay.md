@@ -18,8 +18,8 @@ Classes of ships available:
 | 1 | Carrier | 5 |
 | 2  | Battleship  | 4 |
 | 3  | Cruiser  | 3 |
-| 4  | Submarine  | 3 |
-| 5  | Destroyer  | 2 |
+| 4  | Submarine  | 2 |
+| 5  | Destroyer  | 1 |
 
 
 ## Combat
